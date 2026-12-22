@@ -1,0 +1,18 @@
+# Block Anthropic / Claude crawlers on any self-hosted mirror or documentation site.
+# Note: robots.txt does not govern GitHub-hosted repository pages itself.
+# License: MIT + NO CLAUDE License (MITNC-1.0) / LicenseRef-MITNC-1.0
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: Claude-User
+Disallow: /
+
+User-agent: Claude-SearchBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
